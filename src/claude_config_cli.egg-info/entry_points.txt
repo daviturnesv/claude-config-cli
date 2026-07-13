@@ -1,0 +1,2 @@
+[console_scripts]
+claude-config = claude_config_cli.main:main
